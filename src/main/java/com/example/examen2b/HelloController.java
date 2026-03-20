@@ -2,7 +2,7 @@ package com.example.examen2b;
 
 import javafx.fxml.FXML;
 import javafx.scene.control.Label;
-import javafx.scene.control.Button;
+
 import javafx.scene.shape.Circle;
 import javafx.scene.shape.Rectangle;
 import javafx.scene.control.TextField;
@@ -24,15 +24,46 @@ public class HelloController {
     @FXML
     private TextField txt2;
     @FXML
-    private Circle circulo;
+    private Circle circle;
     @FXML
     private Rectangle rectangle;
     @FXML
     private Rectangle square;
 
-    
-
-
+    @FXML
+    protected void onCircleClick(){
+        circle.setVisible(true);
+        rectangle.setVisible(false);
+        square.setVisible(false);
+        txt2.setVisible(false);
+        txt1.setVisible(true);
+    }
+    @FXML
+    protected void onSquareClick(){
+        circle.setVisible(false);
+        rectangle.setVisible(false);
+        square.setVisible(true);
+        txt2.setVisible(false);
+        txt1.setVisible(true);
+    }
+    @FXML
+    protected void onRectangleClick(){
+        circle.setVisible(false);
+        rectangle.setVisible(true);
+        square.setVisible(false);
+        txt2.setVisible(true);
+        txt1.setVisible(true);
+    }
+    @FXML
+    protected void onClearClick(){
+        circle.setVisible(false);
+        rectangle.setVisible(false);
+        square.setVisible(false);
+        txt2.setVisible(false);
+        txt1.setVisible(false);
+    }
+    @FXML
+    protected void onCalculateClick(){}
 
 
 
