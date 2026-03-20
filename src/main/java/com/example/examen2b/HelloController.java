@@ -63,7 +63,19 @@ public class HelloController {
         txt1.setVisible(false);
     }
     @FXML
-    protected void onCalculateClick(){}
+    protected void onCalculateClick(){
+        double alt = txt2.getText();
+        double num1 = txt1.getText();
+        double area = 0;
+        if (circle.isVisible()){
+            area = 3.14 (num1 * num1);
+        } else if (rectangle.isVisible()) {
+            area = num1 * alt;
+        } else
+            area = num1 * num1;
+        resultado.setText(String.valueOf(area));
+
+    }
 
 
 
