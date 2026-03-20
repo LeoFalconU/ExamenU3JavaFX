@@ -64,11 +64,13 @@ public class HelloController {
     }
     @FXML
     protected void onCalculateClick(){
-        double alt = txt2.getText();
-        double num1 = txt1.getText();
+        Double alt;
+        double num1;
         double area = 0;
+        alt = Double.parseDouble(txt2.getText());
+        num1 = Double.parseDouble(txt1.getText());
         if (circle.isVisible()){
-            area = 3.14 (num1 * num1);
+            area = 3.14 * (num1 * num1);
         } else if (rectangle.isVisible()) {
             area = num1 * alt;
         } else
