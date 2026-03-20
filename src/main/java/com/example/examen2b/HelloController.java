@@ -19,4 +19,24 @@ public class HelloController {
 
     @FXML
     private Label resultado;
+    @FXML
+    private TextField txt1;
+    @FXML
+    private TextField txt2;
+    @FXML
+    private Circle circulo;
+    @FXML
+    private Rectangle rectangle;
+    @FXML
+    private Rectangle square;
+
+    
+
+
+
+
+
+
+
+
 }
