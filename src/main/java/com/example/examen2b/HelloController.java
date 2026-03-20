@@ -61,6 +61,7 @@ public class HelloController {
         square.setVisible(false);
         txt2.setVisible(false);
         txt1.setVisible(false);
+        resultado.setText(String.valueOf(0));
     }
     @FXML
     protected void onCalculateClick(){
@@ -76,6 +77,9 @@ public class HelloController {
         } else
             area = num1 * num1;
         resultado.setText(String.valueOf(area));
+        if (area < 0){
+            resultado.setText(String.valueOf("Error: Datos Invalidos"));
+        }
 
     }
 
